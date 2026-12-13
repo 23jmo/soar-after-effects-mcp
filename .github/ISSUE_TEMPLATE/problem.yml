@@ -1,0 +1,32 @@
+name: Report a problem
+description: Something in the Soar panel or its MCP server does not work
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Leave out your token, license details and client work.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you asked for, what you expected, and any error message.
+    validations:
+      required: true
+  - type: dropdown
+    id: app
+    attributes:
+      label: App
+      options: [After Effects, Premiere Pro, Both]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: After Effects 24.6, Soar 0.1.7, macOS 15
+    validations:
+      required: true
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Agent
+      options: [Soar panel chat, Claude Code, Codex, Cursor, Claude Desktop, Other]
